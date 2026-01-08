@@ -1,0 +1,35 @@
+{
+  "pelvis": {
+    "rotation": [
+      [1.0, 0.0, 0.0],
+      [0.0, 1.0, 0.0],
+      [0.0, 0.0, 1.0]
+    ],
+    "offset": [0.0, 0.0, 0.0],
+    "notes": "Default identity calibration - update after Task #2 calibration procedure"
+  },
+  "thigh_l": {
+    "rotation": [
+      [1.0, 0.0, 0.0],
+      [0.0, 1.0, 0.0],
+      [0.0, 0.0, 1.0]
+    ],
+    "offset": [0.0, 0.0, 0.0],
+    "notes": "Default identity calibration - update after Task #2 calibration procedure"
+  },
+  "thigh_r": {
+    "rotation": [
+      [1.0, 0.0, 0.0],
+      [0.0, 1.0, 0.0],
+      [0.0, 0.0, 1.0]
+    ],
+    "offset": [0.0, 0.0, 0.0],
+    "notes": "Default identity calibration - update after Task #2 calibration procedure"
+  },
+  "calibration_metadata": {
+    "date": "2025-01-07",
+    "method": "default_identity",
+    "operator": "pending_calibration",
+    "notes": "These are default identity transforms. Run Task #2 calibration procedure to determine actual IMU-to-body coordinate transforms."
+  }
+}

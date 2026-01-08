@@ -1,0 +1,46 @@
+{
+  "subjects": [
+    {
+      "subject_id": "subject01",
+      "body_mass": 70.0,
+      "height": 1.75,
+      "age": 28,
+      "sex": "M",
+      "trials": [
+        {
+          "trial_id": "trial01_walking",
+          "activity": "walking",
+          "speed": 1.2,
+          "notes": "Preferred walking speed"
+        },
+        {
+          "trial_id": "trial02_walking_slow",
+          "activity": "walking",
+          "speed": 0.8,
+          "notes": "Slow walking"
+        },
+        {
+          "trial_id": "trial03_walking_fast",
+          "activity": "walking",
+          "speed": 1.6,
+          "notes": "Fast walking"
+        }
+      ]
+    },
+    {
+      "subject_id": "subject02",
+      "body_mass": 65.0,
+      "height": 1.68,
+      "age": 25,
+      "sex": "F",
+      "trials": [
+        {
+          "trial_id": "trial01_walking",
+          "activity": "walking",
+          "speed": 1.1,
+          "notes": "Preferred walking speed"
+        }
+      ]
+    }
+  ]
+}

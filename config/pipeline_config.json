@@ -1,0 +1,38 @@
+{
+  "project_root": "..",
+  "opensim_model": "models/rajagopal_imu.osim",
+  "calibration_file": "calibration/imu_calibration.json",
+
+  "imu_sampling_rate": 200,
+  "grf_sampling_rate": 1000,
+  "filter_cutoff": 15,
+  "filter_order": 4,
+
+  "qc_thresholds": {
+    "imu_sampling_rate": 200,
+    "sampling_rate_tolerance": 0.02,
+    "quaternion_norm_tolerance": 0.01,
+    "max_acc_magnitude": 50,
+    "max_gyro_magnitude": 10,
+    "min_trial_duration": 5,
+    "max_ik_error": 0.05,
+    "max_moment_magnitude": 5.0
+  },
+
+  "task5_thresholds": {
+    "pass_rmse": 0.30,
+    "marginal_rmse": 0.50
+  },
+
+  "task7_paper_benchmark": {
+    "rmse": 0.142,
+    "r_squared": 0.84
+  },
+
+  "output_directories": {
+    "raw_data": "data/raw",
+    "processed_data": "data/processed",
+    "results": "results",
+    "reports": "reports"
+  }
+}

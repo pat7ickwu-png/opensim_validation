@@ -1,0 +1,34 @@
+# OpenSim Validation Pipeline Requirements
+# Python 3.8+
+
+# OpenSim (biomechanics simulation)
+opensim==4.4
+
+# Core numerical and data processing
+numpy>=1.21.0
+pandas>=1.3.0
+scipy>=1.7.0
+
+# Spatial transformations
+scipy>=1.7.0  # for Rotation class
+
+# Plotting and visualization
+matplotlib>=3.4.0
+seaborn>=0.11.0
+
+# Statistical analysis
+statsmodels>=0.13.0
+scikit-learn>=1.0.0
+
+# Excel export
+openpyxl>=3.0.0
+
+# PDF report generation
+reportlab>=3.6.0  # optional, if using reportlab instead of matplotlib PdfPages
+
+# Progress bars (optional)
+tqdm>=4.62.0
+
+# Testing (optional)
+pytest>=7.0.0
+pytest-cov>=3.0.0
